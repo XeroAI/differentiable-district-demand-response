@@ -1,0 +1,284 @@
+{
+  "study": "path2_c1_matched_phi_gap",
+  "n": 10,
+  "rho_w_at_phi090_iqm": {
+    "iqm": 1.3590561433336752,
+    "mean": 1.3730953563627464,
+    "median": 1.354432216307191,
+    "std": 0.06620756143664563,
+    "iqm_boot_lo": 1.3250789436934436,
+    "iqm_boot_hi": 1.4167249539085773,
+    "n": 10
+  },
+  "rho_w_at_realized_served_iqm": {
+    "iqm": 1.1829112017629964,
+    "mean": 1.197385637984863,
+    "median": 1.1860876792242756,
+    "std": 0.051899939364596394,
+    "iqm_boot_lo": 1.1608537173573892,
+    "iqm_boot_hi": 1.2290116370537665,
+    "n": 10
+  },
+  "cells": [
+    {
+      "defect": "clean",
+      "ep_seed": 42,
+      "Cw": 87.22986854602529,
+      "Cr": 61.0617947744585,
+      "served": 0.985476553440094,
+      "lp_phi": 65.17091194928352,
+      "lp_matched": 75.01272574696185,
+      "rho_num_over_lp_phi": 1.338478562551161,
+      "rho_w_matched_phi": 1.162867602495544,
+      "optimality_gap_matched": 1.162867602495544,
+      "i2": {
+        "G_zero": 878.1349821090698,
+        "G_charge": 908.8359060287476,
+        "i2_pass": true
+      },
+      "protocol_flags": {
+        "rho_w_lt_1": false,
+        "rho_arch_style": false,
+        "i1_fail": false,
+        "i2_fail": false,
+        "served_lt_phi": false
+      },
+      "detected_by_protocol": false,
+      "conventional_kpis_finite": true
+    },
+    {
+      "defect": "clean",
+      "ep_seed": 43,
+      "Cw": 88.54866832839136,
+      "Cr": 61.98510287388905,
+      "served": 0.9853175282478333,
+      "lp_phi": 66.85782894203669,
+      "lp_matched": 76.50195905611638,
+      "rho_num_over_lp_phi": 1.3244323025379696,
+      "rho_w_matched_phi": 1.1574692912561673,
+      "optimality_gap_matched": 1.1574692912561673,
+      "i2": {
+        "G_zero": 878.1349821090698,
+        "G_charge": 908.8359060287476,
+        "i2_pass": true
+      },
+      "protocol_flags": {
+        "rho_w_lt_1": false,
+        "rho_arch_style": false,
+        "i1_fail": false,
+        "i2_fail": false,
+        "served_lt_phi": false
+      },
+      "detected_by_protocol": false,
+      "conventional_kpis_finite": true
+    },
+    {
+      "defect": "clean",
+      "ep_seed": 44,
+      "Cw": 94.64307639007214,
+      "Cr": 66.2509403722399,
+      "served": 0.9811346530914307,
+      "lp_phi": 72.79006888283335,
+      "lp_matched": 82.43606508866998,
+      "rho_num_over_lp_phi": 1.3002196294444304,
+      "rho_w_matched_phi": 1.1480785295643605,
+      "optimality_gap_matched": 1.1480785295643605,
+      "i2": {
+        "G_zero": 878.1349821090698,
+        "G_charge": 908.8359060287476,
+        "i2_pass": true
+      },
+      "protocol_flags": {
+        "rho_w_lt_1": false,
+        "rho_arch_style": false,
+        "i1_fail": false,
+        "i2_fail": false,
+        "served_lt_phi": false
+      },
+      "detected_by_protocol": false,
+      "conventional_kpis_finite": true
+    },
+    {
+      "defect": "clean",
+      "ep_seed": 45,
+      "Cw": 86.8254918684189,
+      "Cr": 60.77840144782252,
+      "served": 0.9783852696418762,
+      "lp_phi": 57.203092511117035,
+      "lp_matched": 65.7497400908215,
+      "rho_num_over_lp_phi": 1.517846117350123,
+      "rho_w_matched_phi": 1.3205450203831226,
+      "optimality_gap_matched": 1.3205450203831226,
+      "i2": {
+        "G_zero": 878.1349821090698,
+        "G_charge": 908.8359060287476,
+        "i2_pass": true
+      },
+      "protocol_flags": {
+        "rho_w_lt_1": false,
+        "rho_arch_style": false,
+        "i1_fail": false,
+        "i2_fail": false,
+        "served_lt_phi": false
+      },
+      "detected_by_protocol": false,
+      "conventional_kpis_finite": true
+    },
+    {
+      "defect": "clean",
+      "ep_seed": 46,
+      "Cw": 83.34363349416985,
+      "Cr": 58.3411229141923,
+      "served": 0.982358455657959,
+      "lp_phi": 61.4150505435518,
+      "lp_matched": 70.24864475962693,
+      "rho_num_over_lp_phi": 1.3570555223278313,
+      "rho_w_matched_phi": 1.1864091297326895,
+      "optimality_gap_matched": 1.1864091297326895,
+      "i2": {
+        "G_zero": 878.1349821090698,
+        "G_charge": 908.8359060287476,
+        "i2_pass": true
+      },
+      "protocol_flags": {
+        "rho_w_lt_1": false,
+        "rho_arch_style": false,
+        "i1_fail": false,
+        "i2_fail": false,
+        "served_lt_phi": false
+      },
+      "detected_by_protocol": false,
+      "conventional_kpis_finite": true
+    },
+    {
+      "defect": "clean",
+      "ep_seed": 47,
+      "Cw": 94.77937130672221,
+      "Cr": 66.34638834263049,
+      "served": 0.9827578067779541,
+      "lp_phi": 72.90360789558947,
+      "lp_matched": 82.4695396060598,
+      "rho_num_over_lp_phi": 1.3000642086529188,
+      "rho_w_matched_phi": 1.1492651924512247,
+      "optimality_gap_matched": 1.1492651924512247,
+      "i2": {
+        "G_zero": 878.1349821090698,
+        "G_charge": 908.8359060287476,
+        "i2_pass": true
+      },
+      "protocol_flags": {
+        "rho_w_lt_1": false,
+        "rho_arch_style": false,
+        "i1_fail": false,
+        "i2_fail": false,
+        "served_lt_phi": false
+      },
+      "detected_by_protocol": false,
+      "conventional_kpis_finite": true
+    },
+    {
+      "defect": "clean",
+      "ep_seed": 48,
+      "Cw": 81.84179815064631,
+      "Cr": 57.29068799904021,
+      "served": 0.9889388084411621,
+      "lp_phi": 56.11418701807855,
+      "lp_matched": 65.03120412447326,
+      "rho_num_over_lp_phi": 1.4584867481779427,
+      "rho_w_matched_phi": 1.2585004268719469,
+      "optimality_gap_matched": 1.2585004268719469,
+      "i2": {
+        "G_zero": 878.1349821090698,
+        "G_charge": 908.8359060287476,
+        "i2_pass": true
+      },
+      "protocol_flags": {
+        "rho_w_lt_1": false,
+        "rho_arch_style": false,
+        "i1_fail": false,
+        "i2_fail": false,
+        "served_lt_phi": false
+      },
+      "detected_by_protocol": false,
+      "conventional_kpis_finite": true
+    },
+    {
+      "defect": "clean",
+      "ep_seed": 49,
+      "Cw": 77.3106309631031,
+      "Cr": 54.11802650309277,
+      "served": 0.979080855846405,
+      "lp_phi": 55.491779443199164,
+      "lp_matched": 63.770665305993916,
+      "rho_num_over_lp_phi": 1.3931906984932334,
+      "rho_w_matched_phi": 1.212322791241705,
+      "optimality_gap_matched": 1.212322791241705,
+      "i2": {
+        "G_zero": 878.1349821090698,
+        "G_charge": 908.8359060287476,
+        "i2_pass": true
+      },
+      "protocol_flags": {
+        "rho_w_lt_1": false,
+        "rho_arch_style": false,
+        "i1_fail": false,
+        "i2_fail": false,
+        "served_lt_phi": false
+      },
+      "detected_by_protocol": false,
+      "conventional_kpis_finite": true
+    },
+    {
+      "defect": "clean",
+      "ep_seed": 50,
+      "Cw": 83.32461345163973,
+      "Cr": 58.328488113321626,
+      "served": 0.9907113909721375,
+      "lp_phi": 59.972909769695725,
+      "lp_matched": 69.86614628359025,
+      "rho_num_over_lp_phi": 1.3893708638053044,
+      "rho_w_matched_phi": 1.19263216713601,
+      "optimality_gap_matched": 1.19263216713601,
+      "i2": {
+        "G_zero": 878.1349821090698,
+        "G_charge": 908.8359060287476,
+        "i2_pass": true
+      },
+      "protocol_flags": {
+        "rho_w_lt_1": false,
+        "rho_arch_style": false,
+        "i1_fail": false,
+        "i2_fail": false,
+        "served_lt_phi": false
+      },
+      "detected_by_protocol": false,
+      "conventional_kpis_finite": true
+    },
+    {
+      "defect": "clean",
+      "ep_seed": 51,
+      "Cw": 113.5783963174181,
+      "Cr": 79.50545035777648,
+      "served": 0.9876411557197571,
+      "lp_phi": 84.01956478696555,
+      "lp_matched": 95.78481286350942,
+      "rho_num_over_lp_phi": 1.3518089102865503,
+      "rho_w_matched_phi": 1.1857662287158615,
+      "optimality_gap_matched": 1.1857662287158615,
+      "i2": {
+        "G_zero": 878.1349821090698,
+        "G_charge": 908.8359060287476,
+        "i2_pass": true
+      },
+      "protocol_flags": {
+        "rho_w_lt_1": false,
+        "rho_arch_style": false,
+        "i1_fail": false,
+        "i2_fail": false,
+        "served_lt_phi": false
+      },
+      "detected_by_protocol": false,
+      "conventional_kpis_finite": true
+    }
+  ]
+}

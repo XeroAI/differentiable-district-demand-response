@@ -1,0 +1,64 @@
+# Phase 6 corrected-physics config (Suite E). Does not overwrite default.yaml.
+
+experiment:
+  name: phase6_suite_e
+  seed: 42
+  output_dir: results
+  backend: custom
+
+environment:
+  num_households: 5
+  episode_steps: 48
+  max_grid_import_kw: 50.0
+  comfort_tolerance: 0.15
+  pv_capacity_kw: 8.0
+  ess_capacity_kwh: 13.5
+  ess_max_power_kw: 5.0
+  dr_mode: hybrid
+  physics_version: phase6
+  flex_mode: conserving
+  ess_eta_c: 1.0
+  ess_eta_d: 1.0
+  served_energy_floor: 0.90
+  served_energy_penalty: 2.0
+  deferred_end_penalty: 1.0
+  incentive_ref: running_peak
+  uncertainty:
+    price_forecast_error: 0.08
+    pv_forecast_error: 0.12
+    occupancy_noise: 0.05
+
+reward_weights:
+  cost: 1.0
+  peak_penalty: 0.5
+  comfort_penalty: 0.8
+  incentive_alignment: 0.3
+  self_sufficiency: 0.2
+
+training:
+  algorithm: attention_maddpg
+  total_episodes: 200
+  batch_size: 128
+  buffer_size: 50000
+  gamma: 0.99
+  tau: 0.005
+  actor_lr: 0.0003
+  critic_lr: 0.0003
+  warmup_steps: 1000
+  eval_interval: 20
+
+attention_critic:
+  d_model: 64
+  n_heads: 4
+  n_layers: 2
+  history_len: 8
+
+aemo:
+  region: NSW1
+  start_date: "2023-01-01"
+  end_date: "2026-01-01"
+  cache_path: data/aemo_nsw_prices.csv
+  fallback_seed: 42
+
+robustness:
+  seeds: [11, 22, 33, 42, 44, 55, 66, 77, 88, 99]

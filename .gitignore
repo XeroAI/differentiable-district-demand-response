@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+.venv-*/
+venv/
+env/
+
+# Editors / OS
+.idea/
+.vscode/
+.cursor/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Weights and large binary artefacts (available on reasonable request — see ARTIFACTS.md)
+*.pt
+*.pth
+*.ckpt
+*.onnx
+results/**/checkpoints/**
+!results/path2/checkpoints/README.md
+
+# Logs and local run noise
+*.log
+results/**/logs/
+wandb/
+runs/
+lightning_logs/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Do not ship a figures/ tree in this release
+figures/

@@ -1,0 +1,33 @@
+{
+  "legacy": {
+    "config": "C:/Users/XeroAI/pythonProject/dynamic_electricity_pricing/configs/default.yaml",
+    "physics_version": "legacy",
+    "I2_G_zero_ess": 878.1349821090698,
+    "I2_G_charge_only": 851.1526907086372,
+    "I2_charge_raises_import": false,
+    "I3_served_frac_mean": 0.8297269940376282,
+    "I3_cost_per_served": 0.08793503765305184,
+    "I1_flex_deferred_end": 0.0,
+    "I1_energy_flex_reduced": 170.30557250976562,
+    "gross_cost": 72.97604472124621
+  },
+  "phase6": {
+    "config": "C:/Users/XeroAI/pythonProject/dynamic_electricity_pricing/configs/phase6.yaml",
+    "physics_version": "phase6",
+    "I2_G_zero_ess": 878.1349821090698,
+    "I2_G_charge_only": 908.8359060287476,
+    "I2_charge_raises_import": true,
+    "I3_served_frac_mean": 0.9130898118019104,
+    "I3_cost_per_served": 0.08930520651968923,
+    "I1_flex_deferred_end": 86.92681884765625,
+    "I1_energy_flex_reduced": 86.92684936523438,
+    "gross_cost": 81.55927713432786
+  },
+  "legacy_suite_a_attention_vs_lp": {
+    "attention_cost": 0.6620634198188782,
+    "lp_mean_cost": 64.68739056576447,
+    "rho": 0.010234814142731434,
+    "admissible": false,
+    "note": "rho << 1 indicates inadmissible under-service / accounting defect"
+  }
+}

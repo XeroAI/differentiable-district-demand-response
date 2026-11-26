@@ -1,0 +1,288 @@
+{
+  "seed": 42,
+  "episodes": 5,
+  "tracks": {
+    "legacy_default": {
+      "config": "C:/Users/XeroAI/pythonProject/dynamic_electricity_pricing/configs/default.yaml",
+      "seed": 42,
+      "episodes": 5,
+      "served_frac_floor": 0.9,
+      "physics_version": null,
+      "price_source_note": {},
+      "uncontrolled_mean_cost": 91.4867396936367,
+      "lp_mean_cost": 64.68739056576447,
+      "lp_per_episode": [
+        {
+          "success": true,
+          "cost": 65.17091194928352,
+          "peak_kw": 45.837321043014526,
+          "mean_kw": 15.444099523064992,
+          "energy_grid_import": 741.3167771071196,
+          "energy_load_served": 900.1722690582276,
+          "energy_load_unconstrained": 1000.1914100646973,
+          "served_frac_realized": 0.9
+        },
+        {
+          "success": true,
+          "cost": 66.85782894203669,
+          "peak_kw": 44.917240262031555,
+          "mean_kw": 14.767876890053353,
+          "energy_grid_import": 708.858090722561,
+          "energy_load_served": 860.4247793197632,
+          "energy_load_unconstrained": 956.0275325775146,
+          "served_frac_realized": 0.9
+        },
+        {
+          "success": true,
+          "cost": 72.79006888283335,
+          "peak_kw": 46.39473843574524,
+          "mean_kw": 15.992121309166153,
+          "energy_grid_import": 767.6218228399754,
+          "energy_load_served": 924.2527004241944,
+          "energy_load_unconstrained": 1026.9474449157715,
+          "served_frac_realized": 0.9
+        },
+        {
+          "success": true,
+          "cost": 57.203092511117035,
+          "peak_kw": 48.034602999687195,
+          "mean_kw": 17.384667926778395,
+          "energy_grid_import": 834.464060485363,
+          "energy_load_served": 995.0948495864868,
+          "energy_load_unconstrained": 1105.6609439849854,
+          "served_frac_realized": 0.9
+        },
+        {
+          "success": true,
+          "cost": 61.4150505435518,
+          "peak_kw": 48.141839146614075,
+          "mean_kw": 17.638993280691405,
+          "energy_grid_import": 846.6716774731874,
+          "energy_load_served": 999.7274511337281,
+          "energy_load_unconstrained": 1110.8082790374756,
+          "served_frac_realized": 0.9
+        }
+      ],
+      "uncontrolled_per_episode": [
+        {
+          "cost": 90.47862037749664,
+          "peak_kw": 20.837321043014526,
+          "energy_grid_import": 878.1349963247776,
+          "energy_load_served": 1000.1914100646973
+        },
+        {
+          "cost": 91.30144515072135,
+          "peak_kw": 19.917240262031555,
+          "energy_grid_import": 833.971118837595,
+          "energy_load_served": 956.0275325775146
+        },
+        {
+          "cost": 98.84612609764633,
+          "peak_kw": 21.39473843574524,
+          "energy_grid_import": 904.8910311758518,
+          "energy_load_served": 1026.9474449157715
+        },
+        {
+          "cost": 90.50240158335777,
+          "peak_kw": 23.034602999687195,
+          "energy_grid_import": 983.6045302450657,
+          "energy_load_served": 1105.6609439849854
+        },
+        {
+          "cost": 86.30510525896145,
+          "peak_kw": 23.141839146614075,
+          "energy_grid_import": 988.7518652975559,
+          "energy_load_served": 1110.8082790374756
+        }
+      ]
+    },
+    "suite_e_synthetic": {
+      "config": "C:/Users/XeroAI/pythonProject/dynamic_electricity_pricing/configs/phase6.yaml",
+      "seed": 42,
+      "episodes": 5,
+      "served_frac_floor": 0.9,
+      "physics_version": "phase6",
+      "price_source_note": {},
+      "uncontrolled_mean_cost": 91.4867396936367,
+      "lp_mean_cost": 64.68739056576447,
+      "lp_per_episode": [
+        {
+          "success": true,
+          "cost": 65.17091194928352,
+          "peak_kw": 45.837321043014526,
+          "mean_kw": 15.444099523064992,
+          "energy_grid_import": 741.3167771071196,
+          "energy_load_served": 900.1722690582276,
+          "energy_load_unconstrained": 1000.1914100646973,
+          "served_frac_realized": 0.9
+        },
+        {
+          "success": true,
+          "cost": 66.85782894203669,
+          "peak_kw": 44.917240262031555,
+          "mean_kw": 14.767876890053353,
+          "energy_grid_import": 708.858090722561,
+          "energy_load_served": 860.4247793197632,
+          "energy_load_unconstrained": 956.0275325775146,
+          "served_frac_realized": 0.9
+        },
+        {
+          "success": true,
+          "cost": 72.79006888283335,
+          "peak_kw": 46.39473843574524,
+          "mean_kw": 15.992121309166153,
+          "energy_grid_import": 767.6218228399754,
+          "energy_load_served": 924.2527004241944,
+          "energy_load_unconstrained": 1026.9474449157715,
+          "served_frac_realized": 0.9
+        },
+        {
+          "success": true,
+          "cost": 57.203092511117035,
+          "peak_kw": 48.034602999687195,
+          "mean_kw": 17.384667926778395,
+          "energy_grid_import": 834.464060485363,
+          "energy_load_served": 995.0948495864868,
+          "energy_load_unconstrained": 1105.6609439849854,
+          "served_frac_realized": 0.9
+        },
+        {
+          "success": true,
+          "cost": 61.4150505435518,
+          "peak_kw": 48.141839146614075,
+          "mean_kw": 17.638993280691405,
+          "energy_grid_import": 846.6716774731874,
+          "energy_load_served": 999.7274511337281,
+          "energy_load_unconstrained": 1110.8082790374756,
+          "served_frac_realized": 0.9
+        }
+      ],
+      "uncontrolled_per_episode": [
+        {
+          "cost": 90.47862037749664,
+          "peak_kw": 20.837321043014526,
+          "energy_grid_import": 878.1349963247776,
+          "energy_load_served": 1000.1914100646973
+        },
+        {
+          "cost": 91.30144515072135,
+          "peak_kw": 19.917240262031555,
+          "energy_grid_import": 833.971118837595,
+          "energy_load_served": 956.0275325775146
+        },
+        {
+          "cost": 98.84612609764633,
+          "peak_kw": 21.39473843574524,
+          "energy_grid_import": 904.8910311758518,
+          "energy_load_served": 1026.9474449157715
+        },
+        {
+          "cost": 90.50240158335777,
+          "peak_kw": 23.034602999687195,
+          "energy_grid_import": 983.6045302450657,
+          "energy_load_served": 1105.6609439849854
+        },
+        {
+          "cost": 86.30510525896145,
+          "peak_kw": 23.141839146614075,
+          "energy_grid_import": 988.7518652975559,
+          "energy_load_served": 1110.8082790374756
+        }
+      ]
+    },
+    "real_nsw1": {
+      "config": "C:/Users/XeroAI/pythonProject/dynamic_electricity_pricing/configs/phase6_real_prices.yaml",
+      "seed": 42,
+      "episodes": 5,
+      "served_frac_floor": 0.9,
+      "physics_version": "phase6",
+      "price_source_note": {},
+      "uncontrolled_mean_cost": 98.00568579186253,
+      "lp_mean_cost": 41.360870391901386,
+      "lp_per_episode": [
+        {
+          "success": true,
+          "cost": 47.5108411680688,
+          "peak_kw": 45.837321043014526,
+          "mean_kw": 15.444099523064992,
+          "energy_grid_import": 741.3167771071196,
+          "energy_load_served": 900.1722690582276,
+          "energy_load_unconstrained": 1000.1914100646973,
+          "served_frac_realized": 0.9
+        },
+        {
+          "success": true,
+          "cost": 19.23193491524884,
+          "peak_kw": 44.917240262031555,
+          "mean_kw": 14.767876890053353,
+          "energy_grid_import": 708.858090722561,
+          "energy_load_served": 860.4247793197632,
+          "energy_load_unconstrained": 956.0275325775146,
+          "served_frac_realized": 0.9
+        },
+        {
+          "success": true,
+          "cost": 45.88656218262938,
+          "peak_kw": 46.39473843574524,
+          "mean_kw": 15.992121309166153,
+          "energy_grid_import": 767.6218228399754,
+          "energy_load_served": 924.2527004241944,
+          "energy_load_unconstrained": 1026.9474449157715,
+          "served_frac_realized": 0.9
+        },
+        {
+          "success": true,
+          "cost": 52.12420864155829,
+          "peak_kw": 48.034602999687195,
+          "mean_kw": 17.384667926778395,
+          "energy_grid_import": 834.464060485363,
+          "energy_load_served": 995.0948495864868,
+          "energy_load_unconstrained": 1105.6609439849854,
+          "served_frac_realized": 0.9
+        },
+        {
+          "success": true,
+          "cost": 42.05080505200164,
+          "peak_kw": 48.141839146614075,
+          "mean_kw": 17.638993280691405,
+          "energy_grid_import": 846.6716774731874,
+          "energy_load_served": 999.7274511337281,
+          "energy_load_unconstrained": 1110.8082790374756,
+          "served_frac_realized": 0.9
+        }
+      ],
+      "uncontrolled_per_episode": [
+        {
+          "cost": 73.02092407343378,
+          "peak_kw": 20.837321043014526,
+          "energy_grid_import": 878.1349963247776,
+          "energy_load_served": 1000.1914100646973
+        },
+        {
+          "cost": 35.40529162197767,
+          "peak_kw": 19.917240262031555,
+          "energy_grid_import": 833.971118837595,
+          "energy_load_served": 956.0275325775146
+        },
+        {
+          "cost": 193.37981189207733,
+          "peak_kw": 21.39473843574524,
+          "energy_grid_import": 904.8910311758518,
+          "energy_load_served": 1026.9474449157715
+        },
+        {
+          "cost": 119.3084993626918,
+          "peak_kw": 23.034602999687195,
+          "energy_grid_import": 983.6045302450657,
+          "energy_load_served": 1105.6609439849854
+        },
+        {
+          "cost": 68.91390200913207,
+          "peak_kw": 23.141839146614075,
+          "energy_grid_import": 988.7518652975559,
+          "energy_load_served": 1110.8082790374756
+        }
+      ]
+    }
+  }
+}
