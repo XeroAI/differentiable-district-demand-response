@@ -19,23 +19,12 @@ env/
 .DS_Store
 Thumbs.db
 
-# Weights and large binary artefacts (available on reasonable request — see ARTIFACTS.md)
-*.pt
-*.pth
-*.ckpt
-*.onnx
-results/**/checkpoints/**
-!results/path2/checkpoints/README.md
-
 # Logs and local run noise
 *.log
-results/**/logs/
+results/**/logs*/
+*.partial.json
 wandb/
 runs/
-lightning_logs/
 
 # Notebooks
 .ipynb_checkpoints/
-
-# Do not ship a figures/ tree in this release
-figures/

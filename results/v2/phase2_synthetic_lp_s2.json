@@ -1,0 +1,80 @@
+{
+  "args": {
+    "track": "synthetic",
+    "variant": "lp",
+    "seed": 2,
+    "iters": 0,
+    "days0": 300,
+    "days_iter": 150,
+    "epochs": 30,
+    "hidden": 128,
+    "eval_days": 30,
+    "workers": 4
+  },
+  "best_iter": 0,
+  "history": [
+    {
+      "iter": 0,
+      "samples": 14400,
+      "loss_household": 0.11346877730555005,
+      "loss_signal": 0.07264314247502221,
+      "val": {
+        "cost_mean": 6.956159078959237,
+        "rho_of_sums": 1.2401056299800133,
+        "savings_capture_of_sums": 0.7852198437256968,
+        "min_margin_over_lp": 0.6076536547958815
+      },
+      "train_seconds": 8.233608484268188
+    }
+  ],
+  "test": {
+    "cost_mean": 6.86110995976682,
+    "rho_of_sums": 1.2942304102602338,
+    "savings_capture_of_sums": 0.7709415300155127,
+    "min_margin_over_lp": 0.7048184940005182,
+    "peak_kw_mean": 3.4472683045904793
+  },
+  "test_days": [
+    877,
+    885,
+    892,
+    900,
+    907,
+    915,
+    922,
+    930,
+    937,
+    945,
+    952,
+    960,
+    967,
+    975,
+    982,
+    990,
+    997,
+    1005,
+    1012,
+    1020,
+    1027,
+    1035,
+    1042,
+    1050,
+    1057,
+    1065,
+    1072,
+    1080,
+    1087,
+    1095
+  ],
+  "lp_cost_mean_test": 5.301304856827804,
+  "baseline_days_match": true,
+  "baseline_savings_capture": {
+    "no_control": 0.0,
+    "self_consumption": 0.7532517526192573,
+    "rbc": 0.6541193413749337,
+    "mpc_h6": 0.8500269246748842,
+    "mpc_h12": 0.915092560092911,
+    "mpc_h24": 0.9406275654649563,
+    "mpc_h48": 0.9353196874912486
+  }
+}

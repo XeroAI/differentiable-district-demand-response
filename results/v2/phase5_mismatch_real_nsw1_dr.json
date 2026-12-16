@@ -1,0 +1,203 @@
+{
+  "nominal": {
+    "overrides": {},
+    "capture": {
+      "self_consumption": 0.6448712438882319,
+      "mpc_h12": 0.8726501968094738,
+      "mpc_h24": 0.9759553496966001,
+      "proposed": [
+        0.9027674036448934
+      ],
+      "proposed_mean": 0.9027674036448934,
+      "proposed_sd": 0.0,
+      "proposed_min_margin_over_lp": 0.6081426297869559
+    },
+    "lp_cost_mean": 4.0463659200942566,
+    "no_control_cost_mean": 16.977246217728997
+  },
+  "eta_0.90": {
+    "overrides": {
+      "ess_eta_c": 0.9,
+      "ess_eta_d": 0.9
+    },
+    "capture": {
+      "self_consumption": 0.6158962763202823,
+      "mpc_h12": 0.8358109750314573,
+      "mpc_h24": 0.9671287491744607,
+      "proposed": [
+        0.89467396334602
+      ],
+      "proposed_mean": 0.89467396334602,
+      "proposed_sd": 0.0,
+      "proposed_min_margin_over_lp": 0.5648790524789424
+    },
+    "lp_cost_mean": 4.383691228718323,
+    "no_control_cost_mean": 16.977246217728997
+  },
+  "capacity_0.8": {
+    "overrides": {
+      "ess_capacity_kwh": 10.8
+    },
+    "capture": {
+      "self_consumption": 0.6105314741901512,
+      "mpc_h12": 0.8620111674766028,
+      "mpc_h24": 0.9768610987156187,
+      "proposed": [
+        0.9078995373238802
+      ],
+      "proposed_mean": 0.9078995373238802,
+      "proposed_sd": 0.0,
+      "proposed_min_margin_over_lp": 0.4983275489038763
+    },
+    "lp_cost_mean": 4.622001526248306,
+    "no_control_cost_mean": 16.977246217728997
+  },
+  "power_0.6": {
+    "overrides": {
+      "ess_max_power_kw": 3.0
+    },
+    "capture": {
+      "self_consumption": 0.6444993513299914,
+      "mpc_h12": 0.8744172845105458,
+      "mpc_h24": 0.9767558435433942,
+      "proposed": [
+        0.7201519864848097
+      ],
+      "proposed_mean": 0.7201519864848097,
+      "proposed_sd": 0.0,
+      "proposed_min_margin_over_lp": 1.520614692629911
+    },
+    "lp_cost_mean": 4.046365920094257,
+    "no_control_cost_mean": 16.977246217728997
+  },
+  "load_1.2": {
+    "overrides": {
+      "daily_energy_kwh_lo": 18.0,
+      "daily_energy_kwh_hi": 36.0
+    },
+    "capture": {
+      "self_consumption": 0.5296651280299881,
+      "mpc_h12": 0.8198145378636594,
+      "mpc_h24": 0.9676965358394696,
+      "proposed": [
+        0.8904624906749383
+      ],
+      "proposed_mean": 0.8904624906749383,
+      "proposed_sd": 0.0,
+      "proposed_min_margin_over_lp": 0.757008565305362
+    },
+    "lp_cost_mean": 6.092266126722319,
+    "no_control_cost_mean": 20.689877696835186
+  },
+  "pv_0.7": {
+    "overrides": {
+      "pv_kw_lo": 1.0499999999999998,
+      "pv_kw_hi": 2.8
+    },
+    "capture": {
+      "self_consumption": 0.4569414202209376,
+      "mpc_h12": 0.776315201077276,
+      "mpc_h24": 0.9549713627911789,
+      "proposed": [
+        0.8918986226719785
+      ],
+      "proposed_mean": 0.8918986226719785,
+      "proposed_sd": 0.0,
+      "proposed_min_margin_over_lp": 0.5565030418963097
+    },
+    "lp_cost_mean": 5.560178156110696,
+    "no_control_cost_mean": 17.542355384073527
+  },
+  "deadline_2h": {
+    "overrides": {
+      "max_defer_steps": 4
+    },
+    "capture": {
+      "self_consumption": 0.6453602344848305,
+      "mpc_h12": 0.8834121013383164,
+      "mpc_h24": 0.977108751340265,
+      "proposed": [
+        0.9023420144835506
+      ],
+      "proposed_mean": 0.9023420144835506,
+      "proposed_sd": 0.0,
+      "proposed_min_margin_over_lp": 0.6268037858362092
+    },
+    "lp_cost_mean": 4.0561636710764395,
+    "no_control_cost_mean": 16.977246217728997
+  },
+  "forecast_x2": {
+    "overrides": {
+      "price_fc_sigma": 0.16,
+      "pv_fc_sigma": 0.24,
+      "load_fc_sigma": 0.1
+    },
+    "capture": {
+      "self_consumption": 0.6448712438882319,
+      "mpc_h12": 0.8682139512542346,
+      "mpc_h24": 0.9619255628486669,
+      "proposed": [
+        0.900411749235541
+      ],
+      "proposed_mean": 0.900411749235541,
+      "proposed_sd": 0.0,
+      "proposed_min_margin_over_lp": 0.6038048284633759
+    },
+    "lp_cost_mean": 4.0463659200942566,
+    "no_control_cost_mean": 16.977246217728997
+  },
+  "new_households": {
+    "overrides": {
+      "household_seed": 1
+    },
+    "capture": {
+      "self_consumption": 0.6556989194362833,
+      "mpc_h12": 0.8820608176275067,
+      "mpc_h24": 0.9773777464372051,
+      "proposed": [
+        0.9010820924818291
+      ],
+      "proposed_mean": 0.9010820924818291,
+      "proposed_sd": 0.0,
+      "proposed_min_margin_over_lp": 0.4944858185464569
+    },
+    "lp_cost_mean": 3.764325238582039,
+    "no_control_cost_mean": 16.341543577382062
+  },
+  "N_10": {
+    "overrides": {
+      "num_households": 10
+    },
+    "capture": {
+      "self_consumption": 0.6355254002630057,
+      "mpc_h12": 0.8271509344270799,
+      "mpc_h24": 0.9649631266129306,
+      "proposed": [
+        0.9128728368527619
+      ],
+      "proposed_mean": 0.9128728368527619,
+      "proposed_sd": 0.0,
+      "proposed_min_margin_over_lp": 0.9558294772336833
+    },
+    "lp_cost_mean": 8.45934510499599,
+    "no_control_cost_mean": 32.617887279378024
+  },
+  "N_20": {
+    "overrides": {
+      "num_households": 20
+    },
+    "capture": {
+      "self_consumption": 0.556244856326107,
+      "mpc_h12": 0.8095593673820386,
+      "mpc_h24": 0.9597038560465817,
+      "proposed": [
+        0.9065200605995167
+      ],
+      "proposed_mean": 0.9065200605995167,
+      "proposed_sd": 0.0,
+      "proposed_min_margin_over_lp": 1.9969500398519884
+    },
+    "lp_cost_mean": 19.02578991967755,
+    "no_control_cost_mean": 65.37745654271174
+  }
+}

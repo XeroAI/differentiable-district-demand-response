@@ -1,126 +1,173 @@
-# Accounting-Aware Evaluation of Multi-Agent Reinforcement Learning for Hybrid Price–Incentive Demand Response
+# Decentralised Residential Demand Response Using a Differentiable District Model and a Linear-Programming Cost Bound
 
-This repository contains the code required to reproduce the experiments in the paper.
+Code, data, trained controllers and result files for the paper of the same title, submitted to IET Smart Grid.
 
-This paper is submitted to IET Smart Grid.
+**Authors:** Saud Yonbawi, Adil Afzal, Fatima Aslam, Muhammad Rizwan, Lucia Vilčekova, Iryna Ivanochko  
+**Contact:** Adil Afzal (adil@xeroai.com)
 
-The contribution is an accounting-aware evaluation protocol for hybrid price–incentive demand response under multi-agent CTDE control (wholesale LP admissibility with \(\rho^{\mathrm{w}}\), cost-basis separation, invariants I1–I4, cross-driver transfer, attention scaling, and settlement stress tests). Controllers such as Attention-MADDPG are experimental vehicles. It is not a state-of-the-art Attention controller claim and not a deployment recommendation for hybrid DR over price-only control.
+## What the paper does
 
-## 1. Paper
+A residential district of households with PV, a battery and deferrable load is operated under hybrid
+price-incentive demand response. An aggregator broadcasts two signals; each household decides from its own
+measurements and these signals. All policies are trained together by back-propagating the daily system cost
+through a differentiable model of the district. Because the district model has consistent energy accounting,
+a perfect-foresight linear programme (LP) gives a lower bound on the cost of any controller on the same day,
+so every result is reported as the share of the achievable savings that a controller captures.
 
-**Title:** Accounting-Aware Evaluation of Multi-Agent Reinforcement Learning for Hybrid Price–Incentive Demand Response  
-**Venue:** IET Smart Grid (submitted)  
-**Authors:** Adil Afzal, Saleh Alghamdi, Sultan Alahmari, Sultan Almutairi, Muhammad Rizwan, Ovidiu Bagdasar, Natalia Kryvinska  
-**Corresponding author:** Adil Afzal (adil@xeroai.com)
+Main result on 30 held-out test days (share of achievable savings captured):
 
-## 2. What this repository includes
+| Controller | Synthetic prices | Historical NSW1 prices |
+|---|---|---|
+| Proposed (ten seeds, mean ± s.d.) | 93.9% ± 0.2 | 94.2% ± 0.3 |
+| Centralised MPC, 6 h horizon | 91.5% | 87.3% |
+| Centralised MPC, 12 h horizon | 94.1% | 97.6% |
+| DDPG, MADDPG, attention-critic MADDPG, MAPPO | at most 63% | at most 66% |
 
-| File / path | Role |
-|-------------|------|
-| `src/hybrid_dr/env/` | Corrected-physics residential district hybrid-DR environment (CTDE) |
-| `src/hybrid_dr/algorithms/` | Attention-MADDPG, MADDPG, DDPG, MAPPO, replay buffer, checkpoints |
-| `src/hybrid_dr/baselines/` | RBC, adaptive heuristic, short-horizon MPC |
-| `src/hybrid_dr/data/` | AEMO NSW1 price loader with synthetic fallback |
-| `src/hybrid_dr/training/` | Training / evaluation trainer utilities |
-| `configs/` | Default and campaign YAML configs |
-| `scripts/run_experiment.py` | Main training entry (quick demo or full episodes) |
-| `scripts/run_ablations.py` | Ablation / robustness runners |
-| `scripts/path2_common.py` | Shared Path-2 helpers |
-| `scripts/run_path2_c1_admissibility.py` | Soft unmatched \(\rho^{\mathrm{arch}}\) / LP bounds / invariants |
-| `scripts/run_path2_c1_same_trace_rho.py` | Same-trace wholesale \(\rho^{\mathrm{w}}\) on frozen policies |
-| `scripts/run_path2_c1_same_trace_classical.py` | Classical baselines on the same LP episodes |
-| `scripts/run_path2_c1_defect_injection.py` | Physics / tariff-basis defect injection |
-| `scripts/run_path2_citylearn_admissibility_probe.py` | CityLearn v2 schema probe (district LP abstraction) |
-| `scripts/run_path2_c2_cross_driver.py` | Zero-shot synthetic \(\leftrightarrow\) real transfer |
-| `scripts/run_path2_c3_attention_scaling.py` | Attention scaling by household count \(N\) |
-| `scripts/run_path2_c4_settlement.py` | Settlement refs, hybrid vs price-only, pinned-\(\alpha\), budget-balanced pilot |
-| `scripts/run_path2_m6_tost.py` | TOST equivalence checks for transfer gaps |
-| `scripts/check_gpu.py` | CUDA / device check |
-| `data/` | Cached AEMO NSW1 regional reference price CSVs |
-| `results/path2/` | Final frozen JSON tables for C1–C4 (see `results/path2/README.md`) |
+All numbers of the paper are in `results/v2/summary.json` and the other files of `results/v2/`.
 
-**Not included:** model weights / checkpoints, figure-generation scripts and manuscript plot assets, a `figures/` folder, quick/intermediate result dumps, and manuscript LaTeX.
+## Contents
 
-## 3. Requirements
+| Path | Content |
+|---|---|
+| `src/hybrid_dr/env/district_env_v2.py` | District simulator (48 half-hour steps per day, batteries, load deferral with deadlines, demand charge) |
+| `src/hybrid_dr/optim/district_lp.py` | Perfect-foresight LP bound and the LP used inside MPC |
+| `src/hybrid_dr/learn/diff_sim.py` | Differentiable replica of the simulator (PyTorch) used for training |
+| `src/hybrid_dr/learn/bound_guided.py` | Aggregator and household networks, imitation of the LP solution (warm start) |
+| `src/hybrid_dr/baselines/v2_controllers.py` | Self-consumption, rule-based control, receding-horizon MPC |
+| `src/hybrid_dr/algorithms/` | Model-free baselines: DDPG, MADDPG, attention-critic MADDPG, MAPPO |
+| `scripts/` | One script per experiment (see below) |
+| `data/` | Price series: `aemo_nsw_prices.csv` (synthetic track), `aemo_nsw1_rrp_30min.csv` (historical NSW1 track) |
+| `results/v2/` | Result files of every run reported in the paper |
+| `results/v2/models/` | Trained controllers (PyTorch state dictionaries, about 16 MB in total) |
+| `figures/` | Result figures of the paper |
 
-Python 3.10+ is recommended. Install:
+## Installation
+
+Python 3.10 or later.
 
 ```bash
+python -m venv .venv
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-CPU-only PyTorch is sufficient for small demos. A CUDA GPU is optional and recommended for full multi-seed Path-2 campaigns. CityLearn is optional (used only for the schema probe; the `requirements.txt` marker may skip it on Windows).
+A GPU is not required. The proposed controller trains in roughly 20 to 30 minutes per seed on a laptop CPU.
+The model-free baselines take hours per run. The results of the paper were obtained with Python 3.10,
+PyTorch 2.3, NumPy 1.26, SciPy 1.15 and pandas 2.3.
+
+## Quick checks
 
 ```bash
-python scripts/check_gpu.py
+# The differentiable replica reproduces the cost of the simulator (relative difference about 1e-7)
+python scripts/v2_phase3_finetune.py --check
+
+# The LP bound is tight and never violated, and energy is conserved
+python scripts/v2_phase0_verify_and_baselines.py --verify
+
+# Rebuild the summary of all results from the stored result files
+python scripts/v2_make_tables.py
 ```
 
-## 4. Data
+## Scripts and the results they produce
 
-Public market prices only. Cached series are provided under `data/` for convenience:
+Script and result file names carry the number of the project stage in which they were written.
 
-- `data/aemo_nsw1_rrp_30min.csv`
-- `data/aemo_nsw_prices.csv`
+| Script | Experiment | Result files in `results/v2/` |
+|---|---|---|
+| `v2_phase0_verify_and_baselines.py` | Verification of the bound; self-consumption, rule-based control and MPC | `phase0_verify.json`, `phase0_baselines.json` |
+| `v2_phase2_distill.py` | Imitation of the LP solution (used only as a warm start) | `phase2_*.json`, `models/distill_*.pt` |
+| `v2_phase3_finetune.py` | Proposed method: cost training through the differentiable model; ablations and sensitivity runs | `phase3_*.json`, `models/finetune_*.pt` |
+| `v2_phase4_marl_baselines.py` | DDPG, MADDPG, attention-critic MADDPG, MAPPO | `phase4_*.json` |
+| `v2_phase5_robustness.py` | Full test period, changed districts, transfer between the price tracks (no retraining) | `phase5_full_*`, `phase5_mismatch_*`, `phase5_transfer_*` |
+| `v2_phase5b_rescale.py` | Reduced battery power limit with rescaled battery action | `phase5_rescale_*.json` |
+| `v2_phase5c_forecast.py` | Sensitivity to the forecast error | `phase5_forecast_*.json` |
+| `v2_phase6_analysis.py` | Daily bound ratio, cost components, value of battery and deferral, learned signals | `phase6_analysis.json` |
+| `v2_phase6b_households.py` | Household-level behaviour on one day | `phase6b_households.json` |
+| `v2_phase7_timing.py` | Computation time per control step | `phase7_timing.json` |
+| `v2_phase8_commloss.py` | Calm and volatile days, weekly stability, loss of the broadcast | `phase8_commloss.json` |
+| `v2_make_tables.py` | Summary of all runs | `summary.json` |
+| `v2_make_figures.py` | Comparison, example day and training-curve figures | `figures/` |
 
-Historical NSW1 regional reference prices are publicly available from the [Australian Energy Market Operator (AEMO)](https://www.aemo.com.au/). Re-download helpers live in `src/hybrid_dr/data/aemo_prices.py`.
+Names used in the files:
 
-CityLearn v2 local-evaluation assets (for the optional schema probe) follow the upstream CityLearn layout and are not redistributed here.
+- Price tracks: `synthetic` and `real_nsw1` (historical NSW1 prices).
+- `e2e_scratch`: the proposed controller, trained from random parameters. `lp_distilled`: the same training
+  started from the imitation warm start. `none_scratch`: trained without the broadcast signals.
+- `mpc_h6`, `mpc_h12`, `mpc_h24`: MPC horizon in half-hour steps, that is 3 h, 6 h and 12 h.
+- `_N10`, `_N20`, `_dc0.15`, `_dc0.45`: number of households and demand charge of the sensitivity runs.
+- `abl_*`: design variants (network width, learning rate, batch size, number of training days).
+- `sigdrop_*`: controller trained with withheld broadcasts. `_dr`: controller trained on randomised districts.
+- Savings capture is `(C_no_control - C) / (C_no_control - C_LP)`; the bound ratio `rho` is `C / C_LP`.
 
-## 5. Protocol (paper default)
+## Reproducing the results
 
-- Corrected-physics Suite E district simulator; hybrid price–incentive DR with settlement references \(\{\texttt{running\_peak},\texttt{fixed\_cbl},\texttt{high\_4\_of\_5}\}\)
-- Perfect-foresight LP bound at served-energy floor \(\phi=0.90\); primary clearance uses same-trace wholesale \(\rho^{\mathrm{w}}=C^{\mathrm{w}}/\mathrm{LP}\)
-- Soft unmatched archival \(\rho^{\mathrm{arch}}\) (retail means vs wholesale LP) is a diagnostic only
-- Primary seeds \(n=10\): \(\{11,22,33,42,44,55,66,77,88,99\}\); scaling study uses five seeds \(\{42,7,123,11,22\}\)
-- Fixed training budget 200 episodes (unless a campaign YAML overrides); IQM with bootstrap CIs for multi-seed gaps
-- Headline Path-2 numbers in the paper use this protocol. Controllers are evaluation vehicles, not a claimed Attention SOTA.
-
-## 6. Reproducing the experiments
-
-From this folder, after dependencies are installed:
+The evaluation scripts skip an experiment when its result file exists. Delete the file to recompute it.
+The days of each price track are split in time order into training, validation and test periods (70/10/20);
+the reported test days are never used for training or model selection.
 
 ```bash
-# Quick demo training run
-python scripts/run_experiment.py --quick
+# Classical controllers and verification
+python scripts/v2_phase0_verify_and_baselines.py --verify --baselines --days 30
 
-# C1 — admissibility, same-trace ρ^w, classical baselines, defect injection
-python scripts/run_path2_c1_admissibility.py
-python scripts/run_path2_c1_same_trace_rho.py
-python scripts/run_path2_c1_same_trace_classical.py
-python scripts/run_path2_c1_defect_injection.py
-python scripts/run_path2_citylearn_admissibility_probe.py
+# Proposed controller, seeds 0 to 9, on both tracks
+python scripts/v2_phase3_finetune.py --track synthetic --variant e2e --seed 0 --updates 2000
+python scripts/v2_phase3_finetune.py --track real_nsw1 --variant e2e --seed 0 --updates 2000
 
-# C2 — cross-driver transfer (eval-only needs checkpoints; see §7)
-python scripts/run_path2_c2_cross_driver.py --eval-only
-python scripts/run_path2_m6_tost.py
+# Ablation without broadcast signals (seeds 0 to 2)
+python scripts/v2_phase3_finetune.py --track synthetic --variant none --seed 0 --updates 2000
 
-# C3 — attention scaling by N
-python scripts/run_path2_c3_attention_scaling.py --ns 3,5,10,20 --seeds 42,7,123,11,22
+# Ablation with the imitation warm start (seeds 0 to 9)
+python scripts/v2_phase2_distill.py --track synthetic --variant lp --seed 0 --workers 1 --iters 0
+python scripts/v2_phase3_finetune.py --track synthetic --variant lp --seed 0 --updates 2000 \
+    --init results/v2/models/distill_synthetic_lp_s0.pt
 
-# C4 — settlement sensitivity and hybrid vs price-only
-python scripts/run_path2_c4_settlement.py
+# Sensitivity: number of households and demand charge
+python scripts/v2_phase3_finetune.py --track synthetic --variant e2e --seed 0 --updates 2000 \
+    --households 10 --demand-charge 0.3 --with-classical
 
-# Optional: full training entry / ablations
-python scripts/run_experiment.py --episodes 200
-python scripts/run_ablations.py --quick
+# Design variants, for example a wider network
+python scripts/v2_phase3_finetune.py --track synthetic --variant e2e --seed 0 --updates 2000 \
+    --hidden 256 --tag abl_synthetic_h256
+
+# Controller trained with withheld broadcasts
+python scripts/v2_phase3_finetune.py --track synthetic --variant e2e --seed 0 --updates 2000 \
+    --sig-dropout 0.5 --tag sigdrop_synthetic
+
+# Model-free baselines (DDPG and MADDPG: seeds 0 to 4, 3000 episodes; MAPPO: seeds 0 to 4,
+# 10000 episodes; attention-critic MADDPG: seeds 0 to 2, 1000 episodes)
+python scripts/v2_phase4_marl_baselines.py --track synthetic --algo maddpg --seed 0 --episodes 3000
+python scripts/v2_phase4_marl_baselines.py --track synthetic --algo mappo --seed 0 --episodes 10000 --eval-every 500
+python scripts/v2_phase4_marl_baselines.py --track synthetic --algo attention_maddpg --seed 0 --episodes 1000
+
+# Evaluations of the trained controllers (no training)
+python scripts/v2_phase5_robustness.py --parts full mismatch transfer
+python scripts/v2_phase5b_rescale.py
+python scripts/v2_phase5c_forecast.py
+python scripts/v2_phase6_analysis.py
+python scripts/v2_phase6b_households.py
+python scripts/v2_phase7_timing.py
+python scripts/v2_phase8_commloss.py
+
+# Summary and figures
+python scripts/v2_make_tables.py
+python scripts/v2_make_figures.py
 ```
 
-Final JSON outputs used in the manuscript tables are under `results/path2/` (wholesale / logged primaries only). Exact numeric claims in the paper take precedence if a file and the text ever disagree.
+Small numerical differences between machines and library versions are possible for the trained controllers.
+The stored controllers in `results/v2/models/` reproduce the evaluation results of the paper.
 
-## 7. Model weights
+## Data
 
-Trained model weights are not included in this repository.
+`data/aemo_nsw1_rrp_30min.csv` contains historical half-hourly regional reference prices of the NSW1 region
+of the Australian National Electricity Market, published by the
+[Australian Energy Market Operator (AEMO)](https://www.aemo.com.au/). AEMO data remain subject to AEMO's
+terms of use; please cite AEMO when using the series. `data/aemo_nsw_prices.csv` is a synthetic price series.
+Household load and PV profiles are generated by the simulator from the seeds given in the code.
 
-Weights will be available on request to the corresponding author on a reasonable request.
+## Licence
 
-Figure-generation scripts and manuscript plot assets are likewise not included; they are available on the same basis. See `ARTIFACTS.md`.
+The code is released under the MIT License (see `LICENSE`).
 
-## 8. License and data
+## Citation
 
-Code in this folder is released to support reproduction of the submitted paper (MIT License; see `LICENSE`).
-
-AEMO market data remain under AEMO’s terms of use. Cite AEMO when using the price series. CityLearn, if used, remains under its upstream license.
-
-## 9. Citation
-
-Available soon (Submitted to IET Smart Grid).
+The paper is under review at IET Smart Grid. A citation entry will be added on publication.

@@ -1,0 +1,371 @@
+{
+  "args": {
+    "check": false,
+    "track": "synthetic",
+    "variant": "e2e",
+    "init": "",
+    "seed": 0,
+    "updates": 2000,
+    "batch_days": 64,
+    "lr": 0.001,
+    "hidden": 128,
+    "eval_every": 100,
+    "eval_days": 30,
+    "tag": "abl_synthetic_lr1e-3",
+    "households": 5,
+    "demand_charge": 0.3,
+    "with_classical": false,
+    "train_days": 0,
+    "randomise": 0
+  },
+  "best_update": 2000,
+  "history": [
+    {
+      "update": 0,
+      "val": {
+        "cost_mean": 11.036701610300936,
+        "rho_of_sums": 1.967562220470587,
+        "savings_capture_of_sums": 0.1344927441514673,
+        "min_margin_over_lp": 2.799835696354796,
+        "energy_cost_mean": 9.685453184503208,
+        "peak_cost_mean": 3.8039199340349445,
+        "peak_kw_mean": 12.679733113449817,
+        "export_kwh_mean": 25.429071430009525
+      }
+    },
+    {
+      "update": 100,
+      "train_cost_ema": 7.153720123720941,
+      "val": {
+        "cost_mean": 6.213332942730278,
+        "rho_of_sums": 1.1076786881609,
+        "savings_capture_of_sums": 0.9036788705348759,
+        "min_margin_over_lp": 0.40761537717526686,
+        "energy_cost_mean": 2.920009226739395,
+        "peak_cost_mean": 0.7765035715282719,
+        "peak_kw_mean": 2.5883452384275727,
+        "export_kwh_mean": 0.7960336049229457
+      }
+    },
+    {
+      "update": 200,
+      "train_cost_ema": 6.223656409317424,
+      "val": {
+        "cost_mean": 6.1040685663061,
+        "rho_of_sums": 1.0881996384695647,
+        "savings_capture_of_sums": 0.9211033404947354,
+        "min_margin_over_lp": 0.30260916357494594,
+        "energy_cost_mean": 2.7216707033248517,
+        "peak_cost_mean": 0.7112791686057932,
+        "peak_kw_mean": 2.3709305620193106,
+        "export_kwh_mean": 0.5529779373479352
+      }
+    },
+    {
+      "update": 300,
+      "train_cost_ema": 5.988329376606327,
+      "val": {
+        "cost_mean": 6.080372854653595,
+        "rho_of_sums": 1.0839752978394694,
+        "savings_capture_of_sums": 0.9248821129490227,
+        "min_margin_over_lp": 0.28211553969896386,
+        "energy_cost_mean": 2.503808244697741,
+        "peak_cost_mean": 0.7273910881711715,
+        "peak_kw_mean": 2.4246369605705715,
+        "export_kwh_mean": 0.7239899433585975
+      }
+    },
+    {
+      "update": 400,
+      "train_cost_ema": 5.92957803237582,
+      "val": {
+        "cost_mean": 6.021935911498423,
+        "rho_of_sums": 1.0735574822916985,
+        "savings_capture_of_sums": 0.9342010949802786,
+        "min_margin_over_lp": 0.25555377671947355,
+        "energy_cost_mean": 2.5384191056934977,
+        "peak_cost_mean": 0.687830388999893,
+        "peak_kw_mean": 2.292767963332976,
+        "export_kwh_mean": 0.4409683913124669
+      }
+    },
+    {
+      "update": 500,
+      "train_cost_ema": 5.931912631210784,
+      "val": {
+        "cost_mean": 6.050827959903595,
+        "rho_of_sums": 1.0787081971448538,
+        "savings_capture_of_sums": 0.9295936589065089,
+        "min_margin_over_lp": 0.2591056162661616,
+        "energy_cost_mean": 2.7020025472474005,
+        "peak_cost_mean": 0.7917476463027273,
+        "peak_kw_mean": 2.639158821009091,
+        "export_kwh_mean": 0.49257400953880065
+      }
+    },
+    {
+      "update": 600,
+      "train_cost_ema": 5.898574068495155,
+      "val": {
+        "cost_mean": 6.0353081120899805,
+        "rho_of_sums": 1.0759414043743563,
+        "savings_capture_of_sums": 0.9320686203794055,
+        "min_margin_over_lp": 0.20202246170483829,
+        "energy_cost_mean": 2.3954424855600127,
+        "peak_cost_mean": 0.7546726608251684,
+        "peak_kw_mean": 2.515575536083895,
+        "export_kwh_mean": 0.700950093279566
+      }
+    },
+    {
+      "update": 700,
+      "train_cost_ema": 5.880407966193805,
+      "val": {
+        "cost_mean": 5.995025739241131,
+        "rho_of_sums": 1.068760085374635,
+        "savings_capture_of_sums": 0.9384924798163713,
+        "min_margin_over_lp": 0.2694544943944459,
+        "energy_cost_mean": 2.482654308274973,
+        "peak_cost_mean": 0.6866852667013571,
+        "peak_kw_mean": 2.2889508890045236,
+        "export_kwh_mean": 0.5030890558838464
+      }
+    },
+    {
+      "update": 800,
+      "train_cost_ema": 5.859687146768223,
+      "val": {
+        "cost_mean": 5.973179999990361,
+        "rho_of_sums": 1.0648655476091173,
+        "savings_capture_of_sums": 0.9419762358197757,
+        "min_margin_over_lp": 0.21197510456520918,
+        "energy_cost_mean": 2.4870347393204773,
+        "peak_cost_mean": 0.720093854879789,
+        "peak_kw_mean": 2.4003128495992976,
+        "export_kwh_mean": 0.3629951375874457
+      }
+    },
+    {
+      "update": 900,
+      "train_cost_ema": 5.879022809539201,
+      "val": {
+        "cost_mean": 5.991529326277056,
+        "rho_of_sums": 1.068136764177942,
+        "savings_capture_of_sums": 0.9390500553469658,
+        "min_margin_over_lp": 0.16297189635731302,
+        "energy_cost_mean": 2.3854095781553712,
+        "peak_cost_mean": 0.7492671101644438,
+        "peak_kw_mean": 2.497557033881479,
+        "export_kwh_mean": 0.4976948251312069
+      }
+    },
+    {
+      "update": 1000,
+      "train_cost_ema": 5.858446802648893,
+      "val": {
+        "cost_mean": 6.101419651816953,
+        "rho_of_sums": 1.0877274046212528,
+        "savings_capture_of_sums": 0.9215257648241727,
+        "min_margin_over_lp": 0.25750036557704314,
+        "energy_cost_mean": 2.382860768632101,
+        "peak_cost_mean": 0.7632521279063182,
+        "peak_kw_mean": 2.544173759687728,
+        "export_kwh_mean": 1.279877570667291
+      }
+    },
+    {
+      "update": 1100,
+      "train_cost_ema": 5.895161736153113,
+      "val": {
+        "cost_mean": 5.962523709669787,
+        "rho_of_sums": 1.062965803012819,
+        "savings_capture_of_sums": 0.9436756022249208,
+        "min_margin_over_lp": 0.18573351479442124,
+        "energy_cost_mean": 2.3157044479330984,
+        "peak_cost_mean": 0.7337534812925295,
+        "peak_kw_mean": 2.4458449376417657,
+        "export_kwh_mean": 0.5571968687575058
+      }
+    },
+    {
+      "update": 1200,
+      "train_cost_ema": 5.88671787751586,
+      "val": {
+        "cost_mean": 5.95916008544555,
+        "rho_of_sums": 1.0623661546594296,
+        "savings_capture_of_sums": 0.9442120018381299,
+        "min_margin_over_lp": 0.176269756076465,
+        "energy_cost_mean": 2.3797400659524564,
+        "peak_cost_mean": 0.6929058861785091,
+        "peak_kw_mean": 2.3096862872616972,
+        "export_kwh_mean": 0.4625688848201613
+      }
+    },
+    {
+      "update": 1300,
+      "train_cost_ema": 5.862124407362615,
+      "val": {
+        "cost_mean": 6.024724479671305,
+        "rho_of_sums": 1.0740546128276047,
+        "savings_capture_of_sums": 0.9337563999758357,
+        "min_margin_over_lp": 0.23361828882502333,
+        "energy_cost_mean": 2.236341364769392,
+        "peak_cost_mean": 0.778896528415151,
+        "peak_kw_mean": 2.596321761383837,
+        "export_kwh_mean": 0.8380006052843213
+      }
+    },
+    {
+      "update": 1400,
+      "train_cost_ema": 5.8811936787005985,
+      "val": {
+        "cost_mean": 5.948105838261942,
+        "rho_of_sums": 1.0603954645110332,
+        "savings_capture_of_sums": 0.9459748307150541,
+        "min_margin_over_lp": 0.23242797568916718,
+        "energy_cost_mean": 2.3435695945081148,
+        "peak_cost_mean": 0.6794308126890692,
+        "peak_kw_mean": 2.264769375630231,
+        "export_kwh_mean": 0.41182982072985247
+      }
+    },
+    {
+      "update": 1500,
+      "train_cost_ema": 5.806775903357453,
+      "val": {
+        "cost_mean": 5.945039246906358,
+        "rho_of_sums": 1.0598487695373067,
+        "savings_capture_of_sums": 0.9464638622796245,
+        "min_margin_over_lp": 0.1692488515367403,
+        "energy_cost_mean": 2.268990026550649,
+        "peak_cost_mean": 0.7141839717655685,
+        "peak_kw_mean": 2.3806132392185626,
+        "export_kwh_mean": 0.5032366335437921
+      }
+    },
+    {
+      "update": 1600,
+      "train_cost_ema": 5.844120196682684,
+      "val": {
+        "cost_mean": 5.933953483587399,
+        "rho_of_sums": 1.0578724608663264,
+        "savings_capture_of_sums": 0.9482317170576853,
+        "min_margin_over_lp": 0.16838741187878714,
+        "energy_cost_mean": 2.3287286587310367,
+        "peak_cost_mean": 0.6695508404655467,
+        "peak_kw_mean": 2.2318361348851554,
+        "export_kwh_mean": 0.41047925033118227
+      }
+    },
+    {
+      "update": 1700,
+      "train_cost_ema": 5.834224799061956,
+      "val": {
+        "cost_mean": 5.953112805465323,
+        "rho_of_sums": 1.06128807897651,
+        "savings_capture_of_sums": 0.9451763659959893,
+        "min_margin_over_lp": 0.20109284447125209,
+        "energy_cost_mean": 2.3250763904001226,
+        "peak_cost_mean": 0.6979069284563174,
+        "peak_kw_mean": 2.3263564281877245,
+        "export_kwh_mean": 0.4914311906867237
+      }
+    },
+    {
+      "update": 1800,
+      "train_cost_ema": 5.812041735526942,
+      "val": {
+        "cost_mean": 5.927304097668074,
+        "rho_of_sums": 1.0566870450613015,
+        "savings_capture_of_sums": 0.9492920994896775,
+        "min_margin_over_lp": 0.1713159762067189,
+        "energy_cost_mean": 2.3729458804324985,
+        "peak_cost_mean": 0.675550121235234,
+        "peak_kw_mean": 2.2518337374507795,
+        "export_kwh_mean": 0.3634619131498708
+      }
+    },
+    {
+      "update": 1900,
+      "train_cost_ema": 5.831435303079723,
+      "val": {
+        "cost_mean": 6.049923326896704,
+        "rho_of_sums": 1.0785469241676007,
+        "savings_capture_of_sums": 0.9297379213932325,
+        "min_margin_over_lp": 0.18228008005622964,
+        "energy_cost_mean": 2.3253114188596067,
+        "peak_cost_mean": 0.7618588736656001,
+        "peak_kw_mean": 2.5395295788853334,
+        "export_kwh_mean": 1.2041198823001862
+      }
+    },
+    {
+      "update": 2000,
+      "train_cost_ema": 5.8419707631006,
+      "val": {
+        "cost_mean": 5.917757899712315,
+        "rho_of_sums": 1.0549852016020786,
+        "savings_capture_of_sums": 0.9508144386541391,
+        "min_margin_over_lp": 0.17446299737005067,
+        "energy_cost_mean": 2.3637801877263156,
+        "peak_cost_mean": 0.6781521434950769,
+        "peak_kw_mean": 2.26050714498359,
+        "export_kwh_mean": 0.37392033190095725
+      }
+    }
+  ],
+  "test": {
+    "cost_mean": 5.694951495617274,
+    "rho_of_sums": 1.0742546692598658,
+    "savings_capture_of_sums": 0.9421927158554902,
+    "min_margin_over_lp": 0.2100224053157831,
+    "energy_cost_mean": 2.1157393306630814,
+    "peak_cost_mean": 0.6451334709957829,
+    "peak_kw_mean": 2.1504449033192765,
+    "export_kwh_mean": 2.3509888572726023
+  },
+  "test_days": [
+    877,
+    885,
+    892,
+    900,
+    907,
+    915,
+    922,
+    930,
+    937,
+    945,
+    952,
+    960,
+    967,
+    975,
+    982,
+    990,
+    997,
+    1005,
+    1012,
+    1020,
+    1027,
+    1035,
+    1042,
+    1050,
+    1057,
+    1065,
+    1072,
+    1080,
+    1087,
+    1095
+  ],
+  "baseline_days_match": true,
+  "lp_cost_mean_test": 5.301304856827804,
+  "no_control_cost_mean_test": 12.110942164911851,
+  "baseline_savings_capture": {
+    "no_control": 0.0,
+    "self_consumption": 0.7532517526192573,
+    "rbc": 0.6541193413749337,
+    "mpc_h6": 0.8500269246748842,
+    "mpc_h12": 0.915092560092911,
+    "mpc_h24": 0.9406275654649563,
+    "mpc_h48": 0.9553484093358371
+  }
+}

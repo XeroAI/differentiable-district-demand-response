@@ -1,0 +1,235 @@
+{
+  "args": {
+    "track": "synthetic",
+    "algo": "mappo",
+    "seed": 0,
+    "episodes": 10000,
+    "batch": 128,
+    "ppo_episodes": 16,
+    "eval_every": 500,
+    "eval_days": 30,
+    "device": "cuda"
+  },
+  "best_episode": 10000,
+  "history": [
+    {
+      "episode": 500,
+      "val": {
+        "cost_mean": 12.33451307559176,
+        "rho_of_sums": 2.19892888222907,
+        "savings_capture_of_sums": -0.07247019867201948,
+        "min_margin_over_lp": 4.136087089607277
+      }
+    },
+    {
+      "episode": 1000,
+      "val": {
+        "cost_mean": 11.108128825855182,
+        "rho_of_sums": 1.9802958700517965,
+        "savings_capture_of_sums": 0.12310219388731038,
+        "min_margin_over_lp": 2.8485647667459952
+      }
+    },
+    {
+      "episode": 1500,
+      "val": {
+        "cost_mean": 10.358285778527392,
+        "rho_of_sums": 1.8466179920680617,
+        "savings_capture_of_sums": 0.24268021263744885,
+        "min_margin_over_lp": 2.813238147699905
+      }
+    },
+    {
+      "episode": 2000,
+      "val": {
+        "cost_mean": 9.9535902356311,
+        "rho_of_sums": 1.7744711053340398,
+        "savings_capture_of_sums": 0.3072173066186584,
+        "min_margin_over_lp": 2.697402410835333
+      }
+    },
+    {
+      "episode": 2500,
+      "val": {
+        "cost_mean": 9.683814015084995,
+        "rho_of_sums": 1.7263768903892012,
+        "savings_capture_of_sums": 0.3502387176642978,
+        "min_margin_over_lp": 2.60459764177042
+      }
+    },
+    {
+      "episode": 3000,
+      "val": {
+        "cost_mean": 9.721408764315933,
+        "rho_of_sums": 1.7330790746908793,
+        "savings_capture_of_sums": 0.3442434555298222,
+        "min_margin_over_lp": 2.886319426697944
+      }
+    },
+    {
+      "episode": 3500,
+      "val": {
+        "cost_mean": 9.862537233381206,
+        "rho_of_sums": 1.7582386788706745,
+        "savings_capture_of_sums": 0.32173759542989094,
+        "min_margin_over_lp": 2.85532044144026
+      }
+    },
+    {
+      "episode": 4000,
+      "val": {
+        "cost_mean": 9.197290964045367,
+        "rho_of_sums": 1.6396422473396686,
+        "savings_capture_of_sums": 0.42782490416948404,
+        "min_margin_over_lp": 1.877100060828064
+      }
+    },
+    {
+      "episode": 4500,
+      "val": {
+        "cost_mean": 9.083497667455099,
+        "rho_of_sums": 1.619355806768978,
+        "savings_capture_of_sums": 0.44597160433800986,
+        "min_margin_over_lp": 1.7300732606675888
+      }
+    },
+    {
+      "episode": 5000,
+      "val": {
+        "cost_mean": 9.425673682429773,
+        "rho_of_sums": 1.6803570572863407,
+        "savings_capture_of_sums": 0.3914045451643548,
+        "min_margin_over_lp": 2.472201710082481
+      }
+    },
+    {
+      "episode": 5500,
+      "val": {
+        "cost_mean": 9.381073296875378,
+        "rho_of_sums": 1.672405946824738,
+        "savings_capture_of_sums": 0.3985170012431206,
+        "min_margin_over_lp": 2.0282110657547205
+      }
+    },
+    {
+      "episode": 6000,
+      "val": {
+        "cost_mean": 9.429298373295625,
+        "rho_of_sums": 1.6810032471590357,
+        "savings_capture_of_sums": 0.3908265130630174,
+        "min_margin_over_lp": 1.8881111600419036
+      }
+    },
+    {
+      "episode": 6500,
+      "val": {
+        "cost_mean": 9.172620409011396,
+        "rho_of_sums": 1.6352441170144294,
+        "savings_capture_of_sums": 0.4317591356102388,
+        "min_margin_over_lp": 1.6823057574492326
+      }
+    },
+    {
+      "episode": 7000,
+      "val": {
+        "cost_mean": 9.360235185325639,
+        "rho_of_sums": 1.6686910433618272,
+        "savings_capture_of_sums": 0.4018400701206575,
+        "min_margin_over_lp": 2.017789504219932
+      }
+    },
+    {
+      "episode": 7500,
+      "val": {
+        "cost_mean": 9.274359776461539,
+        "rho_of_sums": 1.6533816496575735,
+        "savings_capture_of_sums": 0.4155346843308205,
+        "min_margin_over_lp": 1.8806436290887039
+      }
+    },
+    {
+      "episode": 8000,
+      "val": {
+        "cost_mean": 9.334896699819932,
+        "rho_of_sums": 1.664173838080275,
+        "savings_capture_of_sums": 0.4058808169218701,
+        "min_margin_over_lp": 2.0811615588895505
+      }
+    },
+    {
+      "episode": 8500,
+      "val": {
+        "cost_mean": 9.533039728227942,
+        "rho_of_sums": 1.6994976830758994,
+        "savings_capture_of_sums": 0.3742828033767441,
+        "min_margin_over_lp": 2.2514528275873538
+      }
+    },
+    {
+      "episode": 9000,
+      "val": {
+        "cost_mean": 9.187323662178448,
+        "rho_of_sums": 1.637865331800422,
+        "savings_capture_of_sums": 0.429414397082405,
+        "min_margin_over_lp": 1.8786716509236356
+      }
+    },
+    {
+      "episode": 9500,
+      "val": {
+        "cost_mean": 9.038328756496336,
+        "rho_of_sums": 1.6113033427375762,
+        "savings_capture_of_sums": 0.4531747235784941,
+        "min_margin_over_lp": 1.7816984558325357
+      }
+    },
+    {
+      "episode": 10000,
+      "val": {
+        "cost_mean": 8.910820221373546,
+        "rho_of_sums": 1.5885718251743044,
+        "savings_capture_of_sums": 0.47350860285903423,
+        "min_margin_over_lp": 1.6665807414961877
+      }
+    }
+  ],
+  "test": {
+    "cost_mean": 9.005847328845514,
+    "rho_of_sums": 1.6987982340322216,
+    "savings_capture_of_sums": 0.4559853477629609,
+    "min_margin_over_lp": 1.5506331007203986
+  },
+  "test_days": [
+    877,
+    885,
+    892,
+    900,
+    907,
+    915,
+    922,
+    930,
+    937,
+    945,
+    952,
+    960,
+    967,
+    975,
+    982,
+    990,
+    997,
+    1005,
+    1012,
+    1020,
+    1027,
+    1035,
+    1042,
+    1050,
+    1057,
+    1065,
+    1072,
+    1080,
+    1087,
+    1095
+  ],
+  "train_seconds": 3352.4571027755737
+}

@@ -1,0 +1,106 @@
+{
+  "args": {
+    "track": "synthetic",
+    "variant": "none",
+    "seed": 0,
+    "iters": 2,
+    "days0": 300,
+    "days_iter": 150,
+    "epochs": 30,
+    "hidden": 128,
+    "eval_days": 30,
+    "workers": 4
+  },
+  "best_iter": 0,
+  "history": [
+    {
+      "iter": 0,
+      "samples": 14400,
+      "loss_household": 0.1242174271080229,
+      "loss_signal": 0.0,
+      "val": {
+        "cost_mean": 6.845565187148785,
+        "rho_of_sums": 1.22038956162695,
+        "savings_capture_of_sums": 0.8028563324758284,
+        "min_margin_over_lp": 0.7233820469557708
+      },
+      "train_seconds": 7.960158824920654
+    },
+    {
+      "iter": 1,
+      "samples": 21600,
+      "loss_household": 0.19048058792396827,
+      "loss_signal": 0.0,
+      "val": {
+        "cost_mean": 6.931131902337985,
+        "rho_of_sums": 1.2356439231273917,
+        "savings_capture_of_sums": 0.789210945871598,
+        "min_margin_over_lp": 0.7790895812045342
+      },
+      "train_seconds": 5.648905515670776
+    },
+    {
+      "iter": 2,
+      "samples": 28800,
+      "loss_household": 0.21985158032841154,
+      "loss_signal": 0.0,
+      "val": {
+        "cost_mean": 6.895423239932724,
+        "rho_of_sums": 1.229277979970375,
+        "savings_capture_of_sums": 0.7949054323616116,
+        "min_margin_over_lp": 0.7618788876393188
+      },
+      "train_seconds": 7.246593236923218
+    }
+  ],
+  "test": {
+    "cost_mean": 6.6865235473051765,
+    "rho_of_sums": 1.2612976857373677,
+    "savings_capture_of_sums": 0.7965796667565668,
+    "min_margin_over_lp": 0.7558927724553417,
+    "peak_kw_mean": 3.1494728687794145
+  },
+  "test_days": [
+    877,
+    885,
+    892,
+    900,
+    907,
+    915,
+    922,
+    930,
+    937,
+    945,
+    952,
+    960,
+    967,
+    975,
+    982,
+    990,
+    997,
+    1005,
+    1012,
+    1020,
+    1027,
+    1035,
+    1042,
+    1050,
+    1057,
+    1065,
+    1072,
+    1080,
+    1087,
+    1095
+  ],
+  "lp_cost_mean_test": 5.301304856827804,
+  "baseline_days_match": true,
+  "baseline_savings_capture": {
+    "no_control": 0.0,
+    "self_consumption": 0.7532517526192573,
+    "rbc": 0.6541193413749337,
+    "mpc_h6": 0.8500269246748842,
+    "mpc_h12": 0.915092560092911,
+    "mpc_h24": 0.9406275654649563,
+    "mpc_h48": 0.9353196874912486
+  }
+}

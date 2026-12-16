@@ -1,0 +1,30 @@
+{
+  "synthetic": {
+    "days": 15,
+    "T1_max_replay_rel_error": 1.6788676614019956e-15,
+    "T2_rollouts": 180,
+    "T2_min_margin_over_lp_aud": 6.209315413817471,
+    "T2_tightest_case": {
+      "day": 986,
+      "mode": 1,
+      "cost": 15.143145838173155,
+      "lp": 8.933830424355683
+    },
+    "T3_max_energy_conservation_error_kwh": 5.684341886080802e-14,
+    "pass": true
+  },
+  "real_nsw1": {
+    "days": 15,
+    "T1_max_replay_rel_error": 1.3689599100728214e-15,
+    "T2_rollouts": 180,
+    "T2_min_margin_over_lp_aud": 8.507308359879566,
+    "T2_tightest_case": {
+      "day": 658,
+      "mode": 0,
+      "cost": 11.398254651783457,
+      "lp": 2.890946291903891
+    },
+    "T3_max_energy_conservation_error_kwh": 5.684341886080802e-14,
+    "pass": true
+  }
+}
