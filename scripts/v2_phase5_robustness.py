@@ -26,6 +26,7 @@ import pandas as pd
 import torch
 
 ROOT = Path(__file__).resolve().parents[1]
+(ROOT / "figures").mkdir(exist_ok=True)
 sys.path.insert(0, str(ROOT / "src"))
 
 from hybrid_dr.baselines.v2_controllers import RecedingHorizonMPC, SelfConsumption  # noqa: E402

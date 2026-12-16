@@ -39,7 +39,6 @@ All numbers of the paper are in `results/v2/summary.json` and the other files of
 | `data/` | Price series: `aemo_nsw_prices.csv` (synthetic track), `aemo_nsw1_rrp_30min.csv` (historical NSW1 track) |
 | `results/v2/` | Result files of every run reported in the paper |
 | `results/v2/models/` | Trained controllers (PyTorch state dictionaries, about 16 MB in total) |
-| `figures/` | Result figures of the paper |
 
 ## Installation
 
@@ -71,6 +70,7 @@ python scripts/v2_make_tables.py
 ## Scripts and the results they produce
 
 Script and result file names carry the number of the project stage in which they were written.
+Some analysis scripts also draw a figure, which is written to a `figures/` folder.
 
 | Script | Experiment | Result files in `results/v2/` |
 |---|---|---|
@@ -86,7 +86,6 @@ Script and result file names carry the number of the project stage in which they
 | `v2_phase7_timing.py` | Computation time per control step | `phase7_timing.json` |
 | `v2_phase8_commloss.py` | Calm and volatile days, weekly stability, loss of the broadcast | `phase8_commloss.json` |
 | `v2_make_tables.py` | Summary of all runs | `summary.json` |
-| `v2_make_figures.py` | Comparison, example day and training-curve figures | `figures/` |
 
 Names used in the files:
 
@@ -148,9 +147,8 @@ python scripts/v2_phase6b_households.py
 python scripts/v2_phase7_timing.py
 python scripts/v2_phase8_commloss.py
 
-# Summary and figures
+# Summary of all runs
 python scripts/v2_make_tables.py
-python scripts/v2_make_figures.py
 ```
 
 Small numerical differences between machines and library versions are possible for the trained controllers.

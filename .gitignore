@@ -28,3 +28,6 @@ runs/
 
 # Notebooks
 .ipynb_checkpoints/
+
+# Figures drawn by the analysis scripts
+figures/
