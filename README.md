@@ -168,4 +168,4 @@ The code is released under the MIT License (see `LICENSE`).
 
 ## Citation
 
-The paper is under review at IET Smart Grid. A citation entry will be added on publication.
+The paper is submitted at IET Smart Grid. A citation entry will be added on publication.
